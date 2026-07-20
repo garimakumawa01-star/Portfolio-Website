@@ -1,0 +1,22 @@
+body {
+    background: #0D0D0D;
+}
+
+.navbar .nav-link {
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #FF6B2C !important;
+}
+
+.navbar-brand:hover {
+    color: white !important;
+}
+
+.btn:hover {
+    background: #e55b1d !important;
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
