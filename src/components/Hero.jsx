@@ -24,7 +24,7 @@ function Hero() {
                 textTransform: "uppercase",
               }}
             >
-              Available for Work
+              READY TO BUILD YOUR DREAM WEBSITE
             </span>
 
             <h1
